@@ -1,0 +1,1 @@
+Décodeur Draco 1.5.6, https://github.com/google/draco (étiquette 1.5.6, dossier javascript/), sans modification. Copyright Google LLC, sous licence Apache 2.0 (fichier LICENSE). La visionneuse de la page le prend ici plutôt que chez Google.
